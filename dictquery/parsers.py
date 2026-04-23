@@ -31,7 +31,7 @@ class LiteralExpression:
         self.value = value
 
     def accept(self, visitor):
-        return visitor.visit_literal(self)
+        pass
 
 
 class UnaryExpression:
@@ -39,7 +39,7 @@ class UnaryExpression:
         self.value = value
 
     def accept(self, visitor):
-        return visitor.visit_unary(self)
+        pass
 
 
 class BinaryExpression:
@@ -48,112 +48,112 @@ class BinaryExpression:
         self.right = right
 
     def accept(self, visitor):
-        return visitor.visit_binary(self)
+        pass
 
 
 class NumberExpression(LiteralExpression):
     def accept(self, visitor):
-        return visitor.visit_number(self)
+        pass
 
 
 class BooleanExpression(LiteralExpression):
     def accept(self, visitor):
-        return visitor.visit_boolean(self)
+        pass
 
 
 class NoneExpression(LiteralExpression):
     def accept(self, visitor):
-        return visitor.visit_none(self)
+        pass
 
 
 class NowExpression(LiteralExpression):
     def accept(self, visitor):
-        return visitor.visit_now(self)
+        pass
 
 
 class StringExpression(LiteralExpression):
     def accept(self, visitor):
-        return visitor.visit_string(self)
+        pass
 
 
 class KeyExpression(LiteralExpression):
     def accept(self, visitor):
-        return visitor.visit_key(self)
+        pass
 
 
 class RegexpExpression(LiteralExpression):
     def accept(self, visitor):
-        return visitor.visit_regexp(self)
+        pass
 
 
 class ArrayExpression(LiteralExpression):
     def accept(self, visitor):
-        return visitor.visit_array(self)
+        pass
 
 
 class InExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_in(self)
+        pass
 
 
 class EqualExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_equal(self)
+        pass
 
 
 class NotEqualExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_notequal(self)
+        pass
 
 
 class MatchExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_match(self)
+        pass
 
 
 class LikeExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_like(self)
+        pass
 
 
 class ContainsExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_contains(self)
+        pass
 
 
 class LTExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_lt(self)
+        pass
 
 
 class LTEExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_lte(self)
+        pass
 
 
 class GTExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_gt(self)
+        pass
 
 
 class GTEExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_gte(self)
+        pass
 
 
 class AndExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_and(self)
+        pass
 
 
 class OrExpression(BinaryExpression):
     def accept(self, visitor):
-        return visitor.visit_or(self)
+        pass
 
 
 class NotExpression(UnaryExpression):
     def accept(self, visitor):
-        return visitor.visit_not(self)
+        pass
 
 
 token_to_class = {

@@ -121,12 +121,7 @@ class DataQueryItem:
         self.case_sensitive = case_sensitive
 
     def __apply_op(self, other, op):
-        result = []
-        for val in self.values:
-            if isinstance(val, basestring) and not self.case_sensitive:
-                val = val.lower()
-            result.append(op(val, other))
-        return bool(result and self.strategy(result))
+        pass
 
     def __lt__(self, other):
         return self.__apply_op(other, operator.lt)
@@ -159,7 +154,7 @@ class DataQueryItem:
         return bool(self.__len__())
 
     def match(self, regexp):
-        return self.__apply_op(regexp, lambda val, r: re.match(r, val))
+        pass
 
     def like(self, pattern):
-        return self.__apply_op(pattern, fnmatch.fnmatchcase)
+        pass
